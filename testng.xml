@@ -1,0 +1,13 @@
+<suite name="Assertion Suite" verbose="2"> 
+
+  <test name="Hard vs Soft"> 
+
+    <classes> 
+
+      <class name="demo.tests.AssertionDemoTest"/> 
+
+    </classes> 
+
+  </test> 
+
+</suite> 
